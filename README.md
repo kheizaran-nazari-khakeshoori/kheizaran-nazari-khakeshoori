@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Kheizaran
 
-<!--
-**kheizaran-nazari-khakeshoori/kheizaran-nazari-khakeshoori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+-  I have studied:
+  - Programming in **C**
+  - **Algorithms & Data Structures** (Python)
+  - **Databases** (SQL, NoSQL, MongoDB, Neo4j)
+  - **Operating Systems**
+  - **Computer Networks**
+  - **Statistics**
+  - **Artificial Intelligence** and **Devices for AI**
+  - **Object-Oriented Programming (OOP)**
+- 🌱 I’m always learning and improving my skills as a part-time programmer.
+- 👯 I’m interested in collaborating on **AI and data-driven projects**.
+- 💬 Ask me about **Python, Databases, and OOP**.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Programming:** C, Python, Java, C++  
+- **Databases:** SQL, MongoDB, Neo4j  
+- **CS Foundations:** OS, Computer Networks, Algorithms, Data Structures  
+- **Other:** Git, GitHub, VS Code, Linux  
+
+
+
+
+⭐️ From kheizaran-nazari-khakeshoori 
