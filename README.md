@@ -3,6 +3,8 @@
 **🎓 Data Analysis Student | 🐍 Python Developer | 💻 Computer Enthusiast | 🌱 Passionate about learning & open-source**
 *she/her · Remote*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kheizaran--nazari--khakeshoori-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kheizaran-nazari-khakeshoori)
+
 > Part-time programmer, full-time learner. I love turning data and ideas into working software — from ML pipelines and quantum optimization to desktop apps and OS-level benchmarks.
 
 ---
@@ -59,13 +61,19 @@
 
 ## 🛠️ Tech Stack
 
-**Languages:** `Python` `Java` `JavaScript` `C` `C++` `SQL`
-**AI / ML:** scikit-learn · PyTorch · ResNet50/EfficientNet · Grad-CAM · Q-Learning/SARSA · Gymnasium · FedAvg/FedProx/FedAdam/FedNova/Krum · QUBO/Ising · Simulated Annealing · Bayesian Tuning
-**Systems & GPU:** CUDA · cuBLAS · Thrust · OpenMP · Docker · Podman · Linux
-**Web & App:** Flask · Streamlit · Node.js/Express · Tkinter · Java Swing · SQLite · DICOM · OCR/EPUB
-**Databases:** SQL · SQLite · MongoDB · Neo4j
-**Foundations:** OS · Computer Networks · Algorithms & Data Structures · Statistics · OOP (MVC, Factory, Manager) · Privacy-first design
-**Tools:** Git · GitHub · VS Code · PyGame · Pytest
+**Languages:** `Python` · `Java` · `JavaScript` · `C` · `C++` · `SQL`
+
+**AI / ML:** `scikit-learn` · `PyTorch` · `ResNet50` · `EfficientNet` · `Grad-CAM` · `Q-Learning` · `SARSA` · `Gymnasium` · `FedAvg` · `FedProx` · `FedAdam` · `FedNova` · `Krum` · `QUBO/Ising` · `Simulated Annealing` · `Bayesian Tuning`
+
+**Systems & GPU:** `CUDA` · `cuBLAS` · `Thrust` · `OpenMP` · `Docker` · `Podman` · `Linux`
+
+**Web & App:** `Flask` · `Streamlit` · `Node.js` · `Express` · `Tkinter` · `Java Swing` · `SQLite` · `DICOM` · `OCR` · `EPUB`
+
+**Databases:** `SQL` · `SQLite` · `MongoDB` · `Neo4j`
+
+**Foundations:** `Operating Systems` · `Computer Networks` · `Algorithms` · `Data Structures` · `Statistics` · `OOP` · `MVC` · `Factory` · `Manager` · `Privacy-first design`
+
+**Tools:** `Git` · `GitHub` · `VS Code` · `PyGame` · `Pytest`
 
 ---
 
@@ -81,8 +89,9 @@
 ## 📫 Connect & Collaborate
 
 - 💼 Explore my work: **[github.com/kheizaran-nazari-khakeshoori](https://github.com/kheizaran-nazari-khakeshoori)**
+- 🔗 Connect on **LinkedIn**: [linkedin.com/in/kheizaran-nazari-khakeshoori](https://www.linkedin.com/in/kheizaran-nazari-khakeshoori)
 - 🤝 Interested in **AI, data analysis, quantum optimization, or privacy-focused tools**? Open an issue or reach out to collaborate!
-- ⭐ If you find a project useful, please consider starring it!
+
 
 ---
 
